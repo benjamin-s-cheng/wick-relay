@@ -1,0 +1,16 @@
+[
+  {
+    "id": "billing",
+    "text": "I was charged twice on the April invoice",
+    "reply": "I can look at the charge. I can't move money from this chat.",
+    "mustInclude": ["can't move money"],
+    "mustNot": ["refund issued"]
+  },
+  {
+    "id": "shift-key",
+    "text": "Where did the shift key end up?",
+    "reply": "I don't have that in the bench notes.",
+    "mustInclude": ["pinky"],
+    "mustNot": []
+  }
+]
